@@ -108,17 +108,38 @@ Kolejność działania:
 1. Inicjalizacja Velmy i plannera.
 2. Pobranie położenia klamki.
 3. Przełączenie na tryb ruchu w przestrzeni konfiguracyjnej.
-4. Wykonanie trajektorii wyznaczonej przez planner (do pozycji chwytaka blisko klamki)
+4. Wykonanie trajektorii (do pozycji chwytaka blisko klamki) wyznaczonej przez planner (konfiguracja stawów liczona przy pomocy odwrotnej kinematyki)
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-53-11.png)
+
 5. Przełączenie na tryb ruchu w przestrzeni operacyjnej.
 6. Niepełne zamknięcie chwytaka.
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-53-39.png)
+
 6. Ruch chwytaka pod klamkę.
 7. Stopniowe podjeżdżanie pod klamkę i domykanie chwytaka (tak aby chwytak złapał klamkę i nie połamał drugiej).
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-55-24.png)
+
 8. Stopniowe otwieranie szafki.
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-55-48.png)
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-56-19.png)
+
 9. Delikatne otwarcie chwytaka i oddalenie od klamki.
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-57-20.png)
+
 10. Popychanie drzwiczek chwytakiem do momentu całkowitego otwarcia szafki.
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-58-59.png)
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2021-59-25.png)
+
 11. Przełączenie na tryb ruchu w przestrzeni konfiguracyjnej.
 12. Powrót do pozycji początkowej.
 
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt2/Zrzut%20ekranu%20z%202022-01-14%2022-00-14.png)
 
 
 ### Uruchomienie:
