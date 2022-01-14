@@ -64,12 +64,14 @@ Program ten działanie opiera na skończonym automacie stanów:
 
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt1/Zrzut%20ekranu%20z%202022-01-14%2021-43-47.png)
 
-11. Otworzenie chwytaka.
+11. Przełączenie na tryb ruchu w przestrzeni operacyjnej.
+12. Otworzenie chwytaka.
 
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt1/Zrzut%20ekranu%20z%202022-01-14%2021-44-13.png)
 
-12. Uniesienie chwytaka.
-13. Powrót do pozycji początkowej.
+13. Uniesienie chwytaka.
+14. Przełączenie na tryb ruchu w przestrzeni konfiguracyjnej.
+15. Powrót do pozycji początkowej.
 
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt1/Zrzut%20ekranu%20z%202022-01-14%2021-45-36.png)
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/zdjecia/projekt1/Zrzut%20ekranu%20z%202022-01-14%2021-46-27.png)
@@ -85,20 +87,39 @@ Komendy do uruchomienia:
 
 > rosrun rcprg_ros_utils run_rviz.sh
 
+Planner należy uruchomić komendą:
+>roslaunch velma_ros_plugin velma_planner.launch
+
 Włączenie nadawania pozycji stolików oraz słoika następuje przez wywołanie komendy:
 >roslaunch manipulation_pkg proj1_utils.launch
 
 Octomapa wczytywana jest za pomocą komendy:
 >rosrun octomap_server octomap_server_node /home/student/stero/src/piotrowski-bednarz/manipulation_pkg/octomap/mapa_proj1.bt
 
-Planner należy uruchomić komendą:
->roslaunch velma_ros_plugin velma_planner.launch
-
 Uruchomienie programu:
 >python ~/stero/src/piotrowski-bednarz/manipulation_pkg/scripts/projekt1v2.py
 
 ## Projekt 2
-Celem tego projektu było stworzenie węzła do otwierania szafki przez Velme.
+Celem tego projektu było stworzenie węzła do otwierania szafki przez Velme oraz stworzenie świata do symulacji.
+
+### Opis programu
+Program do wykonywania zadania otwarcia szafki znajduje się w pliku "projekt2.py".
+Kolejność działania:
+1. Inicjalizacja Velmy i plannera.
+2. Pobranie położenia klamki.
+3. Przełączenie na tryb ruchu w przestrzeni konfiguracyjnej.
+4. Wykonanie trajektorii wyznaczonej przez planner (do pozycji chwytaka blisko klamki)
+5. Przełączenie na tryb ruchu w przestrzeni operacyjnej.
+6. Niepełne zamknięcie chwytaka.
+6. Ruch chwytaka pod klamkę.
+7. Stopniowe podjeżdżanie pod klamkę i domykanie chwytaka (tak aby chwytak złapał klamkę i nie połamał drugiej).
+8. Stopniowe otwieranie szafki.
+9. Delikatne otwarcie chwytaka i oddalenie od klamki.
+10. Popychanie drzwiczek chwytakiem do momentu całkowitego otwarcia szafki.
+11. Przełączenie na tryb ruchu w przestrzeni konfiguracyjnej.
+12. Powrót do pozycji początkowej.
+
+
 
 ### Uruchomienie:
 >roscore
@@ -113,4 +134,4 @@ Celem tego projektu było stworzenie węzła do otwierania szafki przez Velme.
 
 >roslaunch manipulation_pkg proj2_utils.launch
 
->python ~/stero/src/piotrowski-bednarz/manipulation_pkg/scripts/projekt1v2.py
+>python ~/stero/src/piotrowski-bednarz/manipulation_pkg/scripts/projekt2.py
