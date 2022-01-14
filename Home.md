@@ -89,10 +89,28 @@ Włączenie nadawania pozycji stolików oraz słoika następuje przez wywołanie
 >roslaunch manipulation_pkg proj1_utils.launch
 
 Octomapa wczytywana jest za pomocą komendy:
->rosrun octomap_server octomap_server_node mapa_proj1.ot
+>rosrun octomap_server octomap_server_node /home/student/stero/src/piotrowski-bednarz/manipulation_pkg/octomap/mapa_proj1.bt
 
 Planner należy uruchomić komendą:
 >roslaunch velma_ros_plugin velma_planner.launch
 
 Uruchomienie programu:
->rosrun octomap_server octomap_server_node mapa.ot
+>python ~/stero/src/piotrowski-bednarz/manipulation_pkg/scripts/projekt1v2.py
+
+## Projekt 2
+Celem tego projektu było stworzenie węzła do otwierania szafki przez Velme.
+
+### Uruchomienie:
+>roscore
+
+>roslaunch manipulation_pkg velma_system2.launch
+
+>roslaunch velma_ros_plugin velma_planner.launch
+
+>rosrun rcprg_ros_utils run_rviz.sh
+
+>roslaunch rcprg_gazebo_utils gazebo_client.launch
+
+>roslaunch manipulation_pkg proj2_utils.launch
+
+>python ~/stero/src/piotrowski-bednarz/manipulation_pkg/scripts/projekt1v2.py
