@@ -156,3 +156,21 @@ Kolejność działania:
 >roslaunch manipulation_pkg proj2_utils.launch
 
 >python ~/stero/src/piotrowski-bednarz/manipulation_pkg/scripts/projekt2.py
+
+
+
+## SysML
+
+### Diagram wymagań
+Są to założenia stawiane naszemu systemowi.
+
+1. Wymagania funkcjonalne (określają do czego ma służyć nasz system):
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/diagram_wymaga%C5%84.jpg)
+
+### Diagram sekwencji
+Diagram obrazuje sekwencje działań wykonywanych podczas otwierania szafki podczas projektu 2. Niektóre sekwencje działań dla funkcji zostały uproszczone i pokazano tylko, że są wykonywane (przypadki Self Message).
+
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek1.jpg)
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek2.jpg)
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek3.jpg)
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek4.jpg)
