@@ -174,3 +174,7 @@ Diagram obrazuje sekwencje działań wykonywanych podczas otwierania szafki podc
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek2.jpg)
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek3.jpg)
 ![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/sek4.jpg)
+
+### Diagram stanów
+Kolejne stany naszego węzła przedstawione są poniżej:
+![](https://github.com/STERO-21Z/piotrowski-bednarz/blob/tiago/manipulation_pkg/sysml/automat_stanow.jpg)
